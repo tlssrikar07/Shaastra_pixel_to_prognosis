@@ -6,7 +6,7 @@ from pathlib import Path
 class Config:
     comp_root: Path = Path.home() / "p2p_round2/data"
     data_root: Path = Path.home() / "p2p_round2/data/participants/participants"
-    work_dir: Path = Path.home() / "p2p_round2/work"
+    work_dir: Path = Path(__file__).resolve().parent
     cache_dir: Path = Path.home() / "p2p_round2/cache"
 
     in_channels: int = 4
